@@ -13,7 +13,7 @@ draft: false
 
 ## 庫存  
 ### Office  
-- [ ] MD B6 slim Using  
+- [ ] MD B6 slim - 高通戰記  
 - [ ] 中村 新書判 Using
 - [ ] 中村 B5 Using  
 - [ ] 中村 B5 x 4  
@@ -26,6 +26,7 @@ draft: false
 
 ### Home  
 - [ ] MD A6 方格 Using  
+- [ ] MD B6 slim Using
 - [ ] MD A6 方格    
 - [ ] MD A5 橫線  
 - [ ] MD A5 格點  

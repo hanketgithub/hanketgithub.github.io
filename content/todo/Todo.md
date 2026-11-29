@@ -14,7 +14,6 @@ draft: false
 ## 庫存  
 ### Office  
 - [ ] MD B6 slim - 高通戰記  
-- [ ] 中村 新書判 Using
 - [ ] 中村 B5 Using  
 - [ ] 中村 B5 x 4  
 - [ ] Muji B6 方格 Using 
@@ -22,6 +21,7 @@ draft: false
 - [ ] Leuchturm A5 藍 - Diary Collection Using  
 - [x] Dingbats A6 熊 方眼 
 - [x] Dingbats A4 鹿 空白  
+- [x] 中村 新書判  
 
 
 ### Home  
@@ -64,13 +64,14 @@ draft: false
 
 
 ### 橄欖油
-- [ ] 30TH HARVEST – Uljara Baioco (445 mg/kg) 2026-08-22 ~ 2026-
-- [ ] Ganga Lupo (954 mg/kg)
+- [ ] Ganga Lupo (954 mg/kg) 2026-11-28 ~ 
 - [ ] Hacienda Vadolivo (596 mg/kg) 
-- [x] Sabor D'oro (526 mg/kg)  2026-02-02 ~ 2026-03-22
+- [ ] FRANTOIO PRUNETI (450 mg/kg)
 - [x] Finca Cortijo Guadiana Summer 2025-10-08 ~ 2026-01-28
+- [x] Sabor D'oro (526 mg/kg)  2026-02-02 ~ 2026-03-22 
 - [x] Frantoio Paolocci (500 mg/kg)  2026-04-14 ~ 2026-06-11
 - [x] La Riserva BIO Riserva Bio (558 mg/kg) 2026-04-14 ~ 2026-08-22
+- [x] 30TH HARVEST – Uljara Baioco (445 mg/kg) 2026-08-22 ~ 2026-11-28  
 
 
 ### 橄欖油 - to buy
